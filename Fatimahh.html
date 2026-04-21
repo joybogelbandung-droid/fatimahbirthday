@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBD Aprilia Nurul Fatimah! 💚</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #f1f8e9;
+            overflow-x: hidden;
+            position: relative;
+        }
+        h1, h2, h3 {
+            font-family: 'Fredoka One', cursive;
+        }
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+        .sparkle-green {
+            position: absolute;
+            color: #4caf50;
+            font-size: 20px;
+            pointer-events: none;
+            animation: fall linear forwards;
+            z-index: 0;
+        }
+        @keyframes fall {
+            to { transform: translateY(100vh); opacity: 0; }
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 4px solid #fff;
+            border-radius: 2.5rem;
+            position: relative;
+            z-index: 10;
+        }
+        .photo-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        .photo-card {
+            background: white;
+            padding: 15px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+        .photo-card:hover {
+            transform: scale(1.05) !important;
+            z-index: 30;
+            box-shadow: 0 20px 40px rgba(76, 175, 80, 0.2);
+        }
+        .img-wrapper {
+            width: 100%;
+            height: 400px;
+            background: #e8f5e9;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+        .photo-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .buttercup-badge {
+            background: #222;
+            color: #8bc34a;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+        .music-control {
+            background: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border: 2px solid #e8f5e9;
+            transition: all 0.3s ease;
+        }
+        .music-control.active {
+            border-color: #8bc34a;
+            background: #f1f8e9;
+        }
+        .equalizer {
+            display: flex;
+            align-items: flex-end;
+            gap: 2px;
+            height: 15px;
+        }
+        .eq-bar {
+            width: 3px;
+            background: #4caf50;
+            border-radius: 1px;
+            height: 100%;
+        }
+        .active .eq-bar {
+            animation: eq 0.8s infinite ease-in-out;
+        }
+        @keyframes eq {
+            0%, 100% { height: 5px; }
+            50% { height: 15px; }
+        }
+        .wish-item {
+            background: #f1f8e9;
+            border-left: 5px solid #4caf50;
+            animation: slideIn 0.4s ease-out;
+        }
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .buttercup-logo-container {
+            width: 160px;
+            height: 160px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            border: 5px solid #4caf50;
+            overflow: hidden;
+            position: relative;
+        }
+        .buttercup-logo-container img {
+            width: 85%;
+            height: 85%;
+            object-fit: contain;
+            display: block;
+        }
+
+        /* Hiasan Stiker Buttercup Kustom */
+        .buttercup-sticker {
+            position: absolute;
+            width: 100px;
+            height: auto;
+            z-index: 1;
+            opacity: 0.9;
+            pointer-events: none;
+            filter: drop-shadow(2px 4px 8px rgba(0,0,0,0.2));
+            transition: transform 0.5s ease;
+        }
+        .sticker-rotate-left { transform: rotate(-15deg); }
+        .sticker-rotate-right { transform: rotate(15deg); }
+    </style>
+</head>
+<body class="min-h-screen py-12 px-4 flex flex-col items-center">
+
+    <!-- Ornamen Stiker Buttercup dari file yang diupload -->
+    <img src="Buttercup.jpeg" class="buttercup-sticker top-10 left-5 sticker-rotate-left hidden lg:block" alt="Stiker 1">
+    <img src="Buttercup_PPG_29.jpeg" class="buttercup-sticker top-40 right-10 sticker-rotate-right hidden lg:block" alt="Stiker 2">
+    <img src="buttercup-power-puff-girl-free-vector.jpeg" class="buttercup-sticker bottom-20 left-10 sticker-rotate-right hidden lg:block" alt="Stiker 3">
+    <img src="cklvx1890cea1.jpeg" class="buttercup-sticker bottom-40 right-5 sticker-rotate-left hidden lg:block" alt="Stiker 4">
+    <img src="vn6dx6133j6a1.jpg" class="buttercup-sticker top-1/2 right-1/4 opacity-30 hidden xl:block" alt="Stiker 5">
+
+    <div id="effect-container" class="fixed inset-0 pointer-events-none"></div>
+
+    <div class="max-w-5xl w-full glass-card p-6 md:p-12 shadow-2xl text-center border-b-[12px] border-green-600">
+        
+        <!-- Pemutar Musik -->
+        <div class="mb-10 flex flex-col items-center">
+            <div id="music-ui" class="music-control">
+                <div id="visualizer" class="equalizer mr-2 hidden">
+                    <div class="eq-bar" style="animation-delay: 0.1s"></div>
+                    <div class="eq-bar" style="animation-delay: 0.3s"></div>
+                    <div class="eq-bar" style="animation-delay: 0.2s"></div>
+                </div>
+                <div class="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center text-white shadow-md">
+                    <span id="music-icon">🎵</span>
+                </div>
+                <div class="text-left">
+                    <p class="text-[10px] text-gray-400 font-bold uppercase tracking-widest">Audio Lokal</p>
+                    <p id="track-status" class="text-sm text-green-800 font-bold">Masa Ini, Nanti, & Masa Indah</p>
+                </div>
+                <div class="flex gap-2 ml-4">
+                    <button onclick="toggleMusic()" id="play-btn" class="bg-green-600 hover:bg-green-700 text-white text-xs px-5 py-2.5 rounded-full font-bold transition-all active:scale-95 shadow-sm">
+                        PUTAR MUSIK
+                    </button>
+                    <button onclick="restartAudio()" class="bg-gray-100 hover:bg-gray-200 text-gray-600 p-2.5 rounded-full transition-all active:rotate-180">
+                        🔄
+                    </button>
+                </div>
+            </div>
+            <audio id="local-audio" loop preload="auto">
+                <source src="Masa-ini-Nanti-dan-Masa-Indah-La.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <!-- LOGO UTAMA: Buttercup -->
+        <div class="flex justify-center mb-6">
+            <div class="relative float-animation">
+                <div class="buttercup-logo-container">
+                    <!-- Menggunakan salah satu stiker unggahan sebagai profil utama -->
+                    <img src="what-do-you-think-buttercups-name-shouldve-been-v0-nsljusva8n5c1.webp" 
+                         alt="Buttercup Utama" onerror="this.src='https://upload.wikimedia.org/wikipedia/en/thumb/5/5e/Buttercup_Powerpuff_Girls.png/220px-Buttercup_Powerpuff_Girls.png'">
+                </div>
+                <div class="absolute -bottom-2 -right-4 bg-black text-green-400 text-[11px] px-4 py-1.5 rounded-full font-bold border border-green-400 uppercase tracking-widest shadow-lg z-20">The Fighter</div>
+            </div>
+        </div>
+
+        <div class="mb-12">
+            <h1 class="text-4xl md:text-6xl text-green-800 mb-3 leading-tight">
+                HAPPY BIRTHDAY <br>FATIMAH! 🥳
+            </h1>
+            <div class="flex justify-center gap-3 mb-4">
+                <span class="buttercup-badge font-bold">Paling Kuat</span>
+                <span class="buttercup-badge font-bold">Paling Keren</span>
+            </div>
+            <p class="text-green-600 font-bold text-lg">21 April • Hari Kartini</p>
+            <div class="h-2 w-32 bg-green-500 mx-auto mt-4 rounded-full opacity-30"></div>
+        </div>
+
+        <!-- Galeri Foto Fatimah (Ganti src dengan path lokal saat kamu download) -->
+        <h3 class="text-2xl text-green-700 mb-8 flex items-center justify-center gap-2">
+            📸 Galeri Spesial Aprilia
+        </h3>
+        
+        <div class="photo-container">
+            <!-- Foto profil yang diupload -->
+            <div class="photo-card" style="transform: rotate(-1.5deg);">
+                <div class="img-wrapper">
+                    <img src="Buttercup.jpeg" alt="Fatimah 1">
+                </div>
+                <p class="mt-2 text-xs font-bold text-green-700">Buttercup 💚</p>
+            </div>
+            <div class="photo-card" style="transform: rotate(1.2deg);">
+                <div class="img-wrapper">
+                    <img src="cklvx1890cea1.jpeg" alt="Fatimah 2">
+                </div>
+                <p class="mt-2 text-xs font-bold text-green-700">Fighter Mode 🥊</p>
+            </div>
+            <div class="photo-card" style="transform: rotate(-1deg);">
+                <div class="img-wrapper">
+                    <img src="vn6dx6133j6a1.jpg" alt="Fatimah 3">
+                </div>
+                <p class="mt-2 text-xs font-bold text-green-700">Cool Style 😎</p>
+            </div>
+        </div>
+
+        <!-- Pesan Personal -->
+        <div class="bg-white p-8 md:p-10 rounded-[2.5rem] mb-12 border-2 border-green-100 text-left shadow-sm relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-green-50 rounded-bl-full -z-10"></div>
+            <div class="text-gray-700 leading-relaxed text-lg space-y-6 relative z-10">
+                <p class="font-bold text-green-700 text-3xl">Aprilia Nurul Fatimahh...</p>
+                <p>Kamu ditakdirin ke dunia ini buat bahagia, sedih, kesal dan marah, tapi buat hari ini... <strong>hari spesial dimana tgl 21 april ini</strong>, kamu harus senang karna kamu mengulang lagi tahun mu dan bertambah umurr...</p>
+                <p>Selamat yaa fatimahh atas ulang tahunnya yang ke 18 inii... semogaa segala hal impian kamu dan segala hal cita cita kamu bisa tercapaii... dengan proses yang dilancarkan... rezeki yang berlimpah... dan makna makna kehidupan yang lebih baik lagii...</p>
+                <p>Semangat terus buat jalanin hari hari nya lagii jangan bete dan cemberut terus yaa... aku slalu ada disini buat kamu kokk.</p>
+                
+                <div class="bg-green-600 text-white p-6 rounded-3xl shadow-md transform -rotate-1">
+                    <p class="italic text-lg">
+                        "Dan untuk hari ini juga bertepatan sama hari kartinii hari dimana perempuan dirayakan dengan segala hak dan kekuatannya yang perlu dihormati dengan segala pengorbanannyaa..."
+                    </p>
+                </div>
+
+                <p>Jdi buat hari ini, jangan sampai jadi hari yang sedih buat kamu ya? klo kamu sedih... aku udah siapin pundak aku buat kamuu.</p>
+                <p>Karna buat hari ini, kamu berhak buat bahagia dan ceriaa. Sekali lagi semangat dan selamat yaa, semangat untuk menjalani hari harinya lagii dan selamat ulang tahunn...! 🥳🥳🥳</p>
+            </div>
+        </div>
+
+        <!-- Kolom Wishlist (Permanen menggunakan LocalStorage) -->
+        <div class="bg-white p-8 rounded-[2.5rem] mb-12 border-4 border-green-50 text-left shadow-lg">
+            <h3 class="text-2xl text-green-700 mb-6 text-center font-bold flex items-center justify-center gap-2">
+                ✨ Wishlist Spesial Fatimah
+                <img src="Buttercup_PPG_29.jpeg" class="w-8 h-8 rounded-full object-cover" alt="Buttercup Mini">
+            </h3>
+            <div class="flex flex-col md:flex-row gap-3 mb-6">
+                <input type="text" id="wishInput" placeholder="Ketik kado impianmu di sini... ✨" class="flex-1 px-6 py-4 rounded-2xl border-2 border-green-50 focus:border-green-500 outline-none transition-all shadow-inner">
+                <button onclick="addWish()" class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-2xl font-bold transition shadow-xl active:scale-95">Simpan Wish</button>
+            </div>
+            <ul id="wishList" class="space-y-4"></ul>
+        </div>
+
+        <!-- Tombol Interaksi -->
+        <div class="flex flex-col sm:flex-row justify-center gap-4 mb-8">
+            <button onclick="surprise('shoulder')" class="bg-green-700 text-white px-10 py-5 rounded-3xl font-bold shadow-lg hover:bg-green-800 transition-all flex items-center justify-center gap-3">
+                <span class="text-2xl">🧸</span> Pundak Aku Siap!
+            </button>
+            <button onclick="surprise('fight')" class="bg-black text-white px-10 py-5 rounded-3xl font-bold shadow-lg hover:bg-gray-900 transition-all flex items-center justify-center gap-3">
+                <span class="text-2xl">🔥</span> Kamu Perempuan Hebat!
+            </button>
+        </div>
+
+        <footer class="mt-16 text-gray-400 text-sm border-t border-gray-100 pt-8">
+            Dibuat khusus untuk Aprilia Nurul Fatimah 💚
+        </footer>
+    </div>
+
+    <!-- Modal Pesan Kejutan -->
+    <div id="modal" class="fixed inset-0 bg-black/80 hidden flex items-center justify-center z-50 p-4 backdrop-blur-sm">
+        <div class="bg-white p-10 rounded-[3rem] text-center max-w-sm shadow-2xl border-b-8 border-green-600">
+            <div id="modal-content" class="text-7xl mb-6"></div>
+            <h2 id="modal-title" class="text-2xl text-green-800 mb-3 font-bold"></h2>
+            <p id="modal-body" class="text-gray-600 mb-8 leading-relaxed"></p>
+            <button onclick="closeModal()" class="bg-green-600 text-white px-12 py-4 rounded-2xl font-bold shadow-lg w-full hover:bg-green-700 transition">Tutup 💚</button>
+        </div>
+    </div>
+
+    <script>
+        // Inisialisasi saat halaman dimuat
+        window.onload = function() {
+            renderWishes();
+        };
+
+        // Efek kelap-kelip hijau
+        function createEffect() {
+            const container = document.getElementById('effect-container');
+            const spark = document.createElement('div');
+            spark.classList.add('sparkle-green');
+            const items = ['💚', '✨', '🥊', '🌸', '👊'];
+            spark.innerHTML = items[Math.floor(Math.random() * items.length)];
+            spark.style.left = Math.random() * 100 + 'vw';
+            spark.style.animationDuration = Math.random() * 3 + 3 + 's';
+            spark.style.opacity = Math.random() * 0.7;
+            container.appendChild(spark);
+            setTimeout(() => spark.remove(), 6000);
+        }
+        setInterval(createEffect, 800);
+
+        // Kontrol Musik
+        const audio = document.getElementById('local-audio');
+        const btn = document.getElementById('play-btn');
+        const icon = document.getElementById('music-icon');
+        const ui = document.getElementById('music-ui');
+        const visual = document.getElementById('visualizer');
+
+        async function toggleMusic() {
+            try {
+                if (audio.paused) {
+                    await audio.play();
+                    btn.innerText = "BERHENTI";
+                    btn.style.backgroundColor = "#ef4444";
+                    icon.innerText = "🎶";
+                    ui.classList.add('active');
+                    visual.classList.remove('hidden');
+                } else {
+                    audio.pause();
+                    btn.innerText = "PUTAR MUSIK";
+                    btn.style.backgroundColor = "#16a34a";
+                    icon.innerText = "🎵";
+                    ui.classList.remove('active');
+                    visual.classList.add('hidden');
+                }
+            } catch (err) {
+                console.error("Audio Error:", err);
+            }
+        }
+
+        function restartAudio() {
+            audio.pause();
+            audio.currentTime = 0;
+            btn.innerText = "PUTAR MUSIK";
+            btn.style.backgroundColor = "#16a34a";
+            icon.innerText = "🎵";
+            ui.classList.remove('active');
+            visual.classList.add('hidden');
+        }
+
+        // Fungsi Wishlist dengan Penyimpanan Lokal
+        function addWish() {
+            const input = document.getElementById('wishInput');
+            const wishText = input.value.trim();
+            if (wishText !== "") {
+                const wishes = JSON.parse(localStorage.getItem('fatimah_wishes') || "[]");
+                wishes.push({ id: Date.now(), text: wishText });
+                localStorage.setItem('fatimah_wishes', JSON.stringify(wishes));
+                input.value = "";
+                renderWishes();
+            }
+        }
+
+        function removeWish(id) {
+            let wishes = JSON.parse(localStorage.getItem('fatimah_wishes') || "[]");
+            wishes = wishes.filter(w => w.id !== id);
+            localStorage.setItem('fatimah_wishes', JSON.stringify(wishes));
+            renderWishes();
+        }
+
+        function renderWishes() {
+            const list = document.getElementById('wishList');
+            const wishes = JSON.parse(localStorage.getItem('fatimah_wishes') || "[]");
+            list.innerHTML = "";
+            
+            wishes.slice().reverse().forEach(wish => {
+                const li = document.createElement('li');
+                li.className = "wish-item p-5 rounded-2xl shadow-sm flex justify-between items-center bg-white border border-green-50";
+                li.innerHTML = `
+                    <div class="flex items-center gap-4">
+                        <span class="bg-green-100 p-2 rounded-full">✨</span>
+                        <span class="text-gray-800 font-bold">${wish.text}</span>
+                    </div>
+                    <button onclick="removeWish(${wish.id})" class="text-red-300 hover:text-red-600 text-xl font-bold transition">✕</button>
+                `;
+                list.appendChild(li);
+            });
+        }
+
+        // Fungsi Kejutan Modal
+        function surprise(type) {
+            const modal = document.getElementById('modal');
+            const content = document.getElementById('modal-content');
+            const title = document.getElementById('modal-title');
+            const body = document.getElementById('modal-body');
+            modal.classList.remove('hidden');
+
+            if (type === 'shoulder') {
+                content.innerHTML = '🧸';
+                title.innerText = 'Sandaran Ternyaman';
+                body.innerText = 'Inget ya Fatimah, pundak aku selalu terbuka lebar buat kamu. Kalo dunia lagi kerasa berat, istirahat di sini ya.';
+            } else if (type === 'fight') {
+                content.innerHTML = '🥊';
+                title.innerText = 'Semangat Terus!';
+                body.innerText = 'Kamu punya kekuatan Buttercup dan semangat Kartini dalam diri kamu. Jangan biarin hari ini sedih ya, kamu hebat!';
+            }
+        }
+
+        function closeModal() {
+            document.getElementById('modal').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
